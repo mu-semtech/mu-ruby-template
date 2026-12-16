@@ -113,12 +113,12 @@ module Mu
     extend self
 
     def session_id_header(request)
-      Mu::log.debug "Get HTTP_MU_SESSION_ID request header from #{request.env.inspect}"
+      Mu::log.debug { "Get HTTP_MU_SESSION_ID request header from #{request.env.inspect}" }
       request.env['HTTP_MU_SESSION_ID']
     end
 
     def rewrite_url_header(request)
-      Mu::log.debug "Get HTTP_X_REWRITE_URL request header from #{request.env.inspect}"
+      Mu::log.debug { "Get HTTP_X_REWRITE_URL request header from #{request.env.inspect}" }
       request.env['HTTP_X_REWRITE_URL']
     end
 
